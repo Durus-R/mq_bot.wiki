@@ -10,7 +10,7 @@
 Of course you can also use an existing token.
 
 ## Create a config.py
-Run `echo DISCORD_TOKEN="Your-token" > config.py`
+Only with not using Docker, run `echo DISCORD_TOKEN="Your-token" > config.py`
 ## Install dependencies
 Run `pip install -r requirements.txt` (on UNIX use pip3)
 

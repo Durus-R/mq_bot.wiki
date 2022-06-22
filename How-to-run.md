@@ -5,7 +5,7 @@
 - Go to "Bot" and click on "Create Bot" (if you haven't created one yet)
 - Go to "Token" and click on "Reveal Token", or create a new token.
 - If the bot has not been used for a long time, you need to create a new token.
-- Copy the token and paste it into a new file named "Token.txt".
+- <Under Construction>
 
 Of course you can also use an existing token.
 

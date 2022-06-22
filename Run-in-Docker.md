@@ -1,6 +1,6 @@
 # How to run in a Docker container
 
-Build it via `docker build -t my-image .`
+Build it via `docker build -t my-image ./docker/` in the 
 
 Run it via `docker run -v /path/to/your/token-folder/:/SECRET -d my-image`
 /path/to/your/token-folder/ must contain the token.txt file.

@@ -4,4 +4,4 @@ Project for the Mainquest Discord Server ([mainquest.org](https://github.com/mai
 
 If you want to contrib, open a pull request.
 
-Uses proprietary data. Take a look to https://github.com/mainquestministries/mq_bot/wiki/Terms-of-Usage
+Uses proprietary data. Take a look at https://github.com/mainquestministries/mq_bot/wiki/Terms-of-Usage

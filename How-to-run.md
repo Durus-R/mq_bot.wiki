@@ -11,6 +11,8 @@ Of course you can also use an existing token.
 
 ## Create a config.py
 Only with not using Docker, run `echo DISCORD_TOKEN="Your-token" > config.py`
+
+You can also use the Environment-Variable `DISCORD_TOKEN`
 ## Install dependencies
 Run `pip install -r requirements.txt` (on UNIX use pip3)
 

@@ -5,7 +5,7 @@
 - Go to "Bot" and click on "Create Bot" (if you haven't created one yet)
 - Go to "Token" and click on "Reveal Token", or create a new token.
 - If the bot has not been used for a long time, you need to create a new token.
-- <Under Construction>
+- `under construction`
 
 Of course you can also use an existing token.
 

@@ -9,6 +9,8 @@
 
 Of course you can also use an existing token.
 
+## Create a config.py
+TODO
 ## Install dependencies
 Run `pip install -r requirements.txt` (on UNIX use pip3)
 

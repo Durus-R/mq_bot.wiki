@@ -21,7 +21,7 @@ For starting run `python3 main.py` in the src directory.
 
 Build it via `docker build -t my-image ./docker/` 
 
-Run it via `docker run -v /path/to/your/token-folder/:/APP/SECRET -d my-image`
+Run it via `docker run -e DISCORD_TOKEN="Your-Token" -d my-image`
 /path/to/your/token-folder/ must contain the config.py file.
 
 Alternative, place it in the root of this repo and build it yourself with removing line 1 

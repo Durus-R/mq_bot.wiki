@@ -10,7 +10,7 @@
 Of course you can also use an existing token.
 
 ## Run in docker
-Refer to 
+Refer to https://github.com/mainquestministries/mq_bot/wiki/Run-in-Docker
 ## Install dependencies
 Run `pip install -r requirements.txt` (on UNIX use pip3)
 

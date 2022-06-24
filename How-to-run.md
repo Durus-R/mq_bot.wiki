@@ -25,6 +25,7 @@ Build it via `docker build -t my-image ./docker/`
 
 Run it via `docker run -v /PATH_TO_AN_DATABASE:/DB -e DISCORD_TOKEN="Your-Token" -d my-image`
 /PATH_TO_AN_DATABASE must contain a (at least empty) database.sqlite file.
+Otherwise, your database will not persist after updating the container.
 
 Alternative, place it in the root of this repo and build it yourself with removing line 1 
 in .dockerignore .

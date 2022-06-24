@@ -24,7 +24,7 @@ For starting run `python3 main.py` in the src directory.
 Build it via `docker build -t my-image ./docker/` 
 
 Run it via `docker run -v /PATH_TO_AN_DATABASE:/DB -e DISCORD_TOKEN="Your-Token" -d my-image`
-/path/to/your/token-folder/ must contain the config.py file.
+/PATH_TO_AN_DATABASE must contain a (at least empty) db.sqlite file.
 
 Alternative, place it in the root of this repo and build it yourself with removing line 1 
 in .dockerignore .
